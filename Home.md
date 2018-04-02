@@ -1,0 +1,3 @@
+Welcome to the Formality wiki. Formality is a React component that is used to generate forms from a JavaScript object. This object can be saved as a file and compiled into the source of your project, or generated on the fly by some server-side code.
+
+Here we will discuss the configuration of Formality, as it is very complex, there is little room for error when configuring it. We have tried to develop it to be as forgiving as possible but some things just won't work if you do it wrong.
